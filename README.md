@@ -1,4 +1,4 @@
-# P2 — Async Streaming Chat with Pydantic
+# Async Streaming Chat with Pydantic
 
 Fully typed multi-turn chat client with async streaming and Pydantic v2 validation.  
 Built to mirror production patterns — same architecture as Anthropic SDK streaming.
